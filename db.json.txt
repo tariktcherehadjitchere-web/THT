@@ -1,0 +1,10 @@
+{
+  "premiumUser": {
+    "c": {
+      "creator": "65113769" // remplacez par votre numéro 
+    },
+    "p": {
+      "premium": "65113769" // remplacez par votre numéro 
+    }
+  }
+}
